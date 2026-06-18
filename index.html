@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>Reparaciones MG | Especialistas en Lavadoras y Secadoras — Monterrey</title>
+  <meta name="description" content="Reparación profesional de lavadoras y secadoras a domicilio en Monterrey y Zona Metropolitana. Especialistas Whirlpool y Maytag. Revisión $250. En 25 minutos llegamos. Llama: 8135573723." />
+  <meta name="keywords" content="reparación lavadoras Monterrey, reparación secadoras Monterrey, técnico lavadoras MTY, servicio a domicilio lavadoras, reparación Whirlpool Monterrey, reparación Maytag Monterrey, Reparaciones MG, zona metropolitana Monterrey" />
+  <meta property="og:title" content="Reparaciones MG | Especialistas en Lavadoras y Secadoras — Monterrey" />
+  <meta property="og:description" content="Servicio profesional a domicilio. Revisión $250. En 25 minutos llegamos. Especialistas Whirlpool y Maytag." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Barlow+Condensed:wght@700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  PRELOADER PREMIUM                                          -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<div id="preloader" class="preloader">
+  <div class="preloader-bg"></div>
+  <div class="preloader-particles" id="preloaderParticles"></div>
+  <div class="preloader-content">
+    <div class="preloader-logo-wrap">
+      <div class="preloader-rings">
+        <div class="p-ring p-ring-1"></div>
+        <div class="p-ring p-ring-2"></div>
+        <div class="p-ring p-ring-3"></div>
+      </div>
+      <!-- Logo real de la empresa -->
+      <div class="preloader-logo-circle">
+        <img
+          src="imagenes/logo.png"
+          alt="Reparaciones MG"
+          class="preloader-logo-img"
+        />
+      </div>
+    </div>
+    <div class="preloader-brand-name">
+      <span class="p-name" id="pName">REPARACIONES</span>
+      <span class="p-mg" id="pMg">MG</span>
+    </div>
+    <p class="preloader-tagline-text">Especialistas en Lavadoras &amp; Secadoras</p>
+    <div class="preloader-progress-wrap">
+      <div class="preloader-progress-bar" id="progressBar"></div>
+    </div>
+    <div class="preloader-percent" id="progressPercent">0%</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  HEADER / NAVBAR                                            -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<header id="navbar" class="navbar">
+  <div class="navbar-inner">
+    <a href="#inicio" class="nav-logo" aria-label="Reparaciones MG">
+      <img src="imagenes/logo.png" alt="Reparaciones MG" class="nav-logo-img" />
+    </a>
+    <nav class="nav-links" aria-label="Menú principal">
+      <a href="#inicio"     class="nav-link">Inicio</a>
+      <a href="#servicios"  class="nav-link">Servicios</a>
+      <a href="#beneficios" class="nav-link">Beneficios</a>
+      <a href="#proceso"    class="nav-link">Proceso</a>
+      <a href="#contacto"   class="nav-link">Contacto</a>
+    </nav>
+    <a href="https://wa.me/528135573723?text=Hola,%20necesito%20reparaci%C3%B3n%20de%20mi%20lavadora"
+       class="nav-cta" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.089.534 4.052 1.472 5.761L.057 23.882l6.304-1.654C8.01 23.041 9.965 23.5 12 23.5c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+      Llamar Ahora
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-nav">
+      <a href="#inicio"     class="mobile-link">Inicio</a>
+      <a href="#servicios"  class="mobile-link">Servicios</a>
+      <a href="#beneficios" class="mobile-link">Beneficios</a>
+      <a href="#proceso"    class="mobile-link">Proceso</a>
+      <a href="#contacto"   class="mobile-link">Contacto</a>
+    </nav>
+    <a href="https://wa.me/528135573723?text=Hola,%20necesito%20reparaci%C3%B3n%20de%20mi%20lavadora"
+       class="mobile-cta" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  HERO — EFECTO WOW: BURBUJAS + AGUA + IMAGEN REAL          -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<section id="inicio" class="hero">
+
+  <!-- Fondo: imagen de gota / agua con overlay -->
+  <div class="hero-bg">
+    <!-- Foto de lavandería / lavadoras y secadoras de fondo -->
+    <div class="hero-bg-photo">
+      <img
+        src="https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=1920&q=85"
+        alt=""
+        aria-hidden="true"
+        loading="eager"
+        onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1920&q=85'"
+      />
+    </div>
+    <!-- Overlay gradiente azul marino sobre la foto -->
+    <div class="hero-gradient-overlay"></div>
+    <!-- Grid de puntos -->
+    <div class="hero-grid-overlay"></div>
+    <!-- Orbs de luz -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+    <!-- Speed lines -->
+    <div class="hero-speed-lines"></div>
+  </div>
+
+  <!-- ✦ BURBUJAS ANIMADAS (generadas por JS) -->
+  <div class="hero-bubbles" id="heroBubbles" aria-hidden="true"></div>
+
+  <!-- Canvas de partículas -->
+  <canvas id="heroCanvas" class="hero-canvas"></canvas>
+
+  <!-- Contenido -->
+  <div class="hero-container">
+
+    <!-- ── Copy ── -->
+    <div class="hero-copy" id="heroCopy">
+
+      <div class="hero-badge" id="heroBadge">
+        <span class="badge-live"></span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFD600"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        Especialistas certificados — <strong>Whirlpool &amp; Maytag</strong>
+      </div>
+
+      <h1 class="hero-title" id="heroTitle">
+        <span class="ht-top">¿Problemas con tu</span>
+        <span class="ht-main">Lavadora<br/>o Secadora?</span>
+        <span class="ht-accent">Lo Resolvemos Hoy ⚡</span>
+      </h1>
+
+      <p class="hero-subtitle" id="heroSubtitle">
+        Servicio profesional a domicilio en toda la Zona Metropolitana de Monterrey.
+        Diagnóstico al momento, piezas originales y garantía en cada reparación.
+      </p>
+
+      <div class="hero-ctas" id="heroCtas">
+        <a href="https://wa.me/528135573723?text=Hola,%20necesito%20reparaci%C3%B3n%20de%20mi%20lavadora%20o%20secadora"
+           class="btn-primary-hero" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.089.534 4.052 1.472 5.761L.057 23.882l6.304-1.654C8.01 23.041 9.965 23.5 12 23.5c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+          Solicitar Servicio Ahora
+        </a>
+        <a href="tel:8135573723" class="btn-secondary-hero">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.9 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          813 557 3723
+        </a>
+      </div>
+
+      <div class="hero-trust" id="heroTrust">
+        <div class="trust-pill">
+          <svg width="13" height="13" viewBox="0 0 24 24" stroke="#4ade80" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"/></svg>
+          Piezas originales
+        </div>
+        <div class="trust-pill">
+          <svg width="13" height="13" viewBox="0 0 24 24" stroke="#4ade80" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"/></svg>
+          Garantía incluida
+        </div>
+        <div class="trust-pill">
+          <svg width="13" height="13" viewBox="0 0 24 24" stroke="#4ade80" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"/></svg>
+          Sin costo si no repara
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Visual: imagen real de lavadora con técnico ── -->
+    <div class="hero-visual" id="heroVisual">
+
+      <!-- Imagen principal premium -->
+      <div class="hero-img-frame" id="heroMainCard">
+        <div class="hero-img-inner">
+          <img
+            src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=900&q=85"
+            alt="Técnico reparando lavadora profesionalmente"
+            loading="eager"
+            onerror="this.src='https://images.unsplash.com/photo-1524578271613-d550eacf6090?auto=format&fit=crop&w=900&q=85'"
+          />
+          <div class="hero-img-overlay"></div>
+        </div>
+        <!-- Badge técnico sobre imagen -->
+        <div class="hero-img-badge">
+          <div class="hib-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#4ade80"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10" stroke="white" stroke-width="2" fill="none"/></svg>
+          </div>
+          <div>
+            <div class="hib-title">Técnico certificado</div>
+            <div class="hib-sub">● En camino — 25 min</div>
+          </div>
+        </div>
+        <!-- Burbujas decorativas sobre imagen -->
+        <div class="img-bubble ib1"></div>
+        <div class="img-bubble ib2"></div>
+        <div class="img-bubble ib3"></div>
+      </div>
+
+      <!-- Tarjeta flotante: precio -->
+      <div class="float-card fc-price" id="fcPrice">
+        <div class="fc-icon fc-icon-yellow">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <div class="fc-body">
+          <span class="fc-label">Revisión desde</span>
+          <span class="fc-value">$250 <small>MXN</small></span>
+          <span class="fc-note">Si repara → ¡gratis!</span>
+        </div>
+      </div>
+
+      <!-- Tarjeta flotante: velocidad -->
+      <div class="float-card fc-speed" id="fcSpeed">
+        <div class="fc-icon fc-icon-blue">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1a3a8f" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div class="fc-body">
+          <span class="fc-label">Llegamos en</span>
+          <span class="fc-value-big">25 min</span>
+          <span class="fc-note">a tu domicilio</span>
+        </div>
+      </div>
+
+      <!-- Tarjeta flotante: rating -->
+      <div class="float-card fc-rating" id="fcRating">
+        <div class="fc-stars">★★★★★</div>
+        <div class="fc-rating-text">+500 clientes satisfechos</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scroll cue -->
+  <div class="hero-scroll-cue" id="heroScrollCue">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Desliza</span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  BRANDS BAR                                                 -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<div class="brands-bar reveal-up">
+  <div class="brands-inner">
+    <span class="brands-label">Especialistas certificados en:</span>
+    <div class="brands-chips">
+      <span class="brand-chip chip-yellow">⭐ Whirlpool</span>
+      <span class="brand-sep">·</span>
+      <span class="brand-chip chip-blue">■ Maytag</span>
+      <span class="brand-sep">·</span>
+      <span class="brand-chip chip-green">✔ Lavadoras</span>
+      <span class="brand-chip chip-green">✔ Secadoras</span>
+      <span class="brand-chip chip-green">✔ Centros de Lavado</span>
+      <span class="brand-chip chip-green">✔ Mantenimiento</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  SERVICIOS                                                   -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<section id="servicios" class="section-dark">
+  <div class="sec-container">
+    <div class="sec-header reveal-up">
+      <div class="sec-badge">Nuestros Servicios</div>
+      <h2 class="sec-title">Todo lo que <em class="em-electric">Necesitas</em><br/>en un Solo Lugar</h2>
+      <p class="sec-subtitle">Diagnóstico al momento, reparación en sitio y garantía en cada trabajo que realizamos.</p>
+    </div>
+    <div class="services-grid">
+
+      <article class="service-card stagger-card">
+        <div class="sc-img-wrap">
+          <img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=600&q=80"
+               alt="Reparación de lavadoras"
+               loading="lazy"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#dbeafe,#eff6ff)'" />
+          <div class="sc-img-overlay"></div>
+          <span class="sc-img-tag">Más solicitado</span>
+        </div>
+        <div class="sc-body">
+          <div class="sc-icon-wrap ic-blue">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1a3a8f" stroke-width="1.8"><rect x="2" y="3" width="20" height="18" rx="3"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>Reparación de Lavadoras</h3>
+          <p>Diagnóstico al momento y reparación en sitio. Todas las marcas y modelos, carga frontal y superior.</p>
+          <ul class="sc-list">
+            <li>No enciende o no centrifuga</li>
+            <li>Hace ruido o vibra en exceso</li>
+            <li>No drena o pierde agua</li>
+            <li>Fallas electrónicas</li>
+          </ul>
+          <a href="https://wa.me/528135573723?text=Hola,%20necesito%20reparación%20de%20lavadora" class="sc-cta" target="_blank" rel="noopener">Solicitar servicio →</a>
+        </div>
+      </article>
+
+      <article class="service-card stagger-card">
+        <div class="sc-img-wrap">
+          <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=600&q=80"
+               alt="Reparación de secadoras"
+               loading="lazy"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#fffbeb,#fef3c7)'" />
+          <div class="sc-img-overlay"></div>
+        </div>
+        <div class="sc-body">
+          <div class="sc-icon-wrap ic-yellow">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.8"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="M8 12c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4"/></svg>
+          </div>
+          <h3>Reparación de Secadoras</h3>
+          <p>Especialistas en secadoras a gas y eléctricas. Reparamos cualquier falla con piezas 100% originales.</p>
+          <ul class="sc-list">
+            <li>No calienta o no seca</li>
+            <li>Se apaga sola</li>
+            <li>Ruidos internos</li>
+            <li>Panel de control dañado</li>
+          </ul>
+          <a href="https://wa.me/528135573723?text=Hola,%20necesito%20reparación%20de%20secadora" class="sc-cta" target="_blank" rel="noopener">Solicitar servicio →</a>
+        </div>
+      </article>
+
+      <article class="service-card stagger-card">
+        <div class="sc-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80"
+               alt="Centros de lavado comerciales"
+               loading="lazy"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#f0fdf4,#dcfce7)'" />
+          <div class="sc-img-overlay"></div>
+        </div>
+        <div class="sc-body">
+          <div class="sc-icon-wrap ic-green">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="1.8"><path d="M2 6h20v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z"/><path d="M2 6l2-3h16l2 3"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="12" r="2"/></svg>
+          </div>
+          <h3>Centros de Lavado</h3>
+          <p>Mantenimiento y reparación de equipos industriales para lavanderías y centros de lavado comerciales.</p>
+          <ul class="sc-list">
+            <li>Equipos de uso intensivo</li>
+            <li>Reparación de emergencia</li>
+            <li>Contratos de mantenimiento</li>
+            <li>Atención prioritaria</li>
+          </ul>
+          <a href="https://wa.me/528135573723?text=Hola,%20necesito%20servicio%20para%20centro%20de%20lavado" class="sc-cta" target="_blank" rel="noopener">Solicitar servicio →</a>
+        </div>
+      </article>
+
+      <article class="service-card stagger-card">
+        <div class="sc-img-wrap">
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=80"
+               alt="Mantenimiento preventivo de electrodomésticos"
+               loading="lazy"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#faf5ff,#ede9fe)'" />
+          <div class="sc-img-overlay"></div>
+        </div>
+        <div class="sc-body">
+          <div class="sc-icon-wrap ic-purple">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>Mantenimiento Preventivo</h3>
+          <p>Programa periódico para alargar la vida de tus equipos y evitar fallas costosas en el futuro.</p>
+          <ul class="sc-list">
+            <li>Limpieza profunda interna</li>
+            <li>Revisión de mangueras y sellos</li>
+            <li>Calibración de componentes</li>
+            <li>Reporte de estado del equipo</li>
+          </ul>
+          <a href="https://wa.me/528135573723?text=Hola,%20me%20interesa%20el%20mantenimiento%20preventivo" class="sc-cta" target="_blank" rel="noopener">Solicitar servicio →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  BENEFICIOS                                                  -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<section id="beneficios" class="section-benefits">
+  <div class="benefits-glow-left"></div>
+  <div class="benefits-glow-right"></div>
+  <div class="sec-container">
+    <div class="sec-header reveal-up">
+      <div class="sec-badge">Por Qué Elegirnos</div>
+      <h2 class="sec-title">La <em class="em-electric">Experiencia</em> que<br/>Hace la Diferencia</h2>
+      <p class="sec-subtitle">No somos un servicio más. Somos el servicio que resuelve tu problema hoy mismo, en tu domicilio.</p>
+    </div>
+    <div class="benefits-grid">
+
+      <div class="benefit-card stagger-card">
+        <div class="benefit-icon-wrap bi-yellow">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h4>En 25 Minutos</h4>
+        <p>Llegamos a tu domicilio en menos de 25 minutos desde que nos llamas. Sin esperas ni citas largas.</p>
+      </div>
+
+      <div class="benefit-card stagger-card">
+        <div class="benefit-icon-wrap bi-blue">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1a3a8f" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h4>Garantía en Reparación</h4>
+        <p>Todos nuestros trabajos incluyen garantía. Si el problema regresa, volvemos sin costo adicional.</p>
+      </div>
+
+      <div class="benefit-card stagger-card">
+        <div class="benefit-icon-wrap bi-green">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h4>Piezas 100% Originales</h4>
+        <p>Usamos exclusivamente refacciones originales para garantizar durabilidad y desempeño óptimo de tu equipo.</p>
+      </div>
+
+      <div class="benefit-card stagger-card">
+        <div class="benefit-icon-wrap bi-purple">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h4>Técnicos Certificados</h4>
+        <p>Equipo especializado y certificado por Whirlpool y Maytag con años de experiencia comprobada en campo.</p>
+      </div>
+
+      <div class="benefit-card stagger-card">
+        <div class="benefit-icon-wrap bi-red">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+        </div>
+        <h4>Revisión sin Compromiso</h4>
+        <p>Solo $250 MXN de diagnóstico completo. Si decides reparar con nosotros, la revisión va completamente gratis.</p>
+      </div>
+
+      <div class="benefit-card stagger-card">
+        <div class="benefit-icon-wrap bi-yellow">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h4>Toda la Zona MTY</h4>
+        <p>Cubrimos Monterrey, Guadalupe, San Nicolás, Apodaca, San Pedro y toda la zona metropolitana.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  PROMO $250                                                  -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<section class="section-promo reveal-up">
+  <div class="sec-container">
+    <div class="promo-inner">
+      <div class="promo-left">
+        <div class="promo-eyebrow">⚡ Oferta Especial</div>
+        <h2 class="promo-title">Revisión y Diagnóstico<br/><span class="promo-price-text">Solo $250 MXN</span></h2>
+        <p class="promo-body">Si requiere reparación, <strong>la revisión va completamente gratis.</strong><br/>No pierdas más tiempo con tu equipo dañado.</p>
+        <div class="promo-checks">
+          <span class="pc-item"><svg width="14" height="14" viewBox="0 0 24 24" stroke="#4ade80" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"/></svg> Sin citas largas</span>
+          <span class="pc-item"><svg width="14" height="14" viewBox="0 0 24 24" stroke="#4ade80" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"/></svg> Diagnóstico al momento</span>
+          <span class="pc-item"><svg width="14" height="14" viewBox="0 0 24 24" stroke="#4ade80" stroke-width="2.5" fill="none"><polyline points="20 6 9 17 4 12"/></svg> Pagas al finalizar</span>
+        </div>
+      </div>
+      <div class="promo-right">
+        <div class="promo-card">
+          <div class="promo-card-header">Revisión desde</div>
+          <div class="promo-card-amount">$250</div>
+          <div class="promo-card-currency">MXN</div>
+          <div class="promo-card-pill">🎉 Si repara = revisión GRATIS</div>
+          <a href="https://wa.me/528135573723?text=Hola,%20quiero%20aprovechar%20la%20revisión%20de%20$250"
+             class="btn-primary-hero promo-btn" target="_blank" rel="noopener">Aprovechar Ahora</a>
+          <div class="promo-card-eta">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Disponible ahora mismo
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  PROCESO                                                     -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<section id="proceso" class="section-dark">
+  <div class="sec-container">
+    <div class="sec-header reveal-up">
+      <div class="sec-badge">Cómo Funciona</div>
+      <h2 class="sec-title">Tu Equipo Reparado<br/><em class="em-electric">en 5 Pasos Simples</em></h2>
+      <p class="sec-subtitle">Proceso claro, rápido y sin complicaciones. Así trabajamos en Reparaciones MG.</p>
+    </div>
+    <div class="process-wrap">
+      <div class="process-step stagger-card">
+        <div class="ps-number">01</div>
+        <div class="ps-connector"></div>
+        <div class="ps-content">
+          <div class="ps-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1a3a8f" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.9 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <h4>Contacto</h4>
+          <p>Llámanos o escríbenos por WhatsApp describiendo el problema con tu equipo.</p>
+        </div>
+      </div>
+      <div class="process-step stagger-card">
+        <div class="ps-number">02</div>
+        <div class="ps-connector"></div>
+        <div class="ps-content">
+          <div class="ps-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <h4>Llegamos en 25 min</h4>
+          <p>Un técnico certificado se dirige a tu domicilio en menos de 25 minutos.</p>
+        </div>
+      </div>
+      <div class="process-step stagger-card">
+        <div class="ps-number">03</div>
+        <div class="ps-connector"></div>
+        <div class="ps-content">
+          <div class="ps-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+          <h4>Diagnóstico Inmediato</h4>
+          <p>Revisión completa del equipo. Te informamos qué falla y el costo exacto.</p>
+        </div>
+      </div>
+      <div class="process-step stagger-card">
+        <div class="ps-number">04</div>
+        <div class="ps-connector"></div>
+        <div class="ps-content">
+          <div class="ps-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+          <h4>Reparación en Sitio</h4>
+          <p>Con tu aprobación, reparamos en tu hogar con piezas originales que llevamos en nuestro vehículo.</p>
+        </div>
+      </div>
+      <div class="process-step stagger-card">
+        <div class="ps-number">05</div>
+        <div class="ps-content">
+          <div class="ps-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
+          <h4>Garantía y Seguimiento</h4>
+          <p>Entregamos tu equipo funcionando con garantía. Puedes contactarnos ante cualquier duda.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  LOGÍSTICA / COBERTURA                                       -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<section class="section-logistics">
+  <div class="sec-container">
+    <div class="logistics-wrap reveal-up">
+      <div class="logistics-left">
+        <div class="sec-badge">Cobertura y Horarios</div>
+        <h2 class="sec-title" style="text-align:left;">Servicio en <em class="em-electric">Toda</em> la<br/>Zona Metropolitana</h2>
+        <p class="logistics-desc">Atendemos con rapidez y profesionalismo en todos los municipios del área metropolitana de Monterrey.</p>
+        <div class="zones-grid">
+          <div class="zone-pill"><span class="z-dot"></span>Monterrey</div>
+          <div class="zone-pill"><span class="z-dot"></span>Guadalupe</div>
+          <div class="zone-pill"><span class="z-dot"></span>San Nicolás de los Garza</div>
+          <div class="zone-pill"><span class="z-dot"></span>Apodaca</div>
+          <div class="zone-pill"><span class="z-dot"></span>San Pedro Garza García</div>
+          <div class="zone-pill"><span class="z-dot"></span>Escobedo</div>
+          <div class="zone-pill"><span class="z-dot"></span>Santa Catarina</div>
+          <div class="zone-pill"><span class="z-dot"></span>Juárez</div>
+        </div>
+      </div>
+      <div class="logistics-right">
+        <div class="logistics-card">
+          <div class="lc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1a3a8f" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+          <div><h5>Horarios de Atención</h5><p>Lun–Sáb: 8:00 am – 8:00 pm<br/>Domingos: 9:00 am – 3:00 pm</p></div>
+        </div>
+        <div class="logistics-card">
+          <div class="lc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div><h5>Tiempo de Respuesta</h5><p>En 25 minutos un técnico está en tu puerta, sin burocracia ni demoras.</p></div>
+        </div>
+        <div class="logistics-card">
+          <div class="lc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div><h5>Garantía del Servicio</h5><p>Garantía en refacciones y mano de obra. Si el equipo falla, regresamos sin costo.</p></div>
+        </div>
+        <div class="logistics-card">
+          <div class="lc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div>
+          <div><h5>Formas de Pago</h5><p>Efectivo, transferencia o tarjeta. Pagas al finalizar el servicio cuando estés satisfecho.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  AUTHORITY / ESTADÍSTICAS                                    -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<section class="section-authority">
+  <!-- Imagen de fondo: agua/burbujas con overlay azul marino -->
+  <div class="authority-bg-photo">
+    <img
+      src="https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1920&q=80"
+      alt=""
+      aria-hidden="true"
+      loading="lazy"
+      onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1920&q=80'"
+    />
+  </div>
+  <div class="authority-bg-glow"></div>
+  <div class="sec-container">
+    <div class="authority-inner reveal-up">
+      <div class="authority-lightning">⚡</div>
+      <h2 class="authority-title">Experiencia que<br/><span class="em-yellow">Hace la Diferencia</span></h2>
+      <p class="authority-desc">En Reparaciones MG llevamos años resolviendo problemas con lavadoras y secadoras en Monterrey. Somos el servicio de confianza de cientos de familias regiomontanas.</p>
+      <div class="stats-row">
+        <div class="stat-box"><span class="stat-num" data-target="500" data-prefix="+" data-suffix="">+500</span><span class="stat-lbl">Clientes satisfechos</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-box"><span class="stat-num" data-target="25" data-suffix=" min">25 min</span><span class="stat-lbl">Tiempo de llegada</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-box"><span class="stat-num" data-target="98" data-suffix="%">98%</span><span class="stat-lbl">Reparaciones exitosas</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-box"><span class="stat-num" data-target="100" data-suffix="%">100%</span><span class="stat-lbl">Piezas originales</span></div>
+      </div>
+      <a href="https://wa.me/528135573723?text=Hola,%20necesito%20reparación%20urgente"
+         class="btn-primary-hero authority-btn" target="_blank" rel="noopener">
+        Contactar Ahora — Es Gratis
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  CONTACTO                                                    -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<section id="contacto" class="section-contact">
+  <div class="sec-container">
+    <div class="sec-header reveal-up">
+      <div class="sec-badge">Contáctanos</div>
+      <h2 class="sec-title">¿Listo para Resolver<br/><em class="em-electric">el Problema Hoy?</em></h2>
+      <p class="sec-subtitle">Escríbenos o llámanos y un técnico estará en tu puerta en 25 minutos.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal-up">
+        <div class="contact-wa-card">
+          <div class="cwa-icon">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="#16a34a"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.089.534 4.052 1.472 5.761L.057 23.882l6.304-1.654C8.01 23.041 9.965 23.5 12 23.5c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.5c-1.94 0-3.757-.52-5.317-1.427l-.381-.226-3.96 1.039 1.057-3.855-.247-.397A9.448 9.448 0 0 1 2.5 12c0-5.238 4.262-9.5 9.5-9.5s9.5 4.262 9.5 9.5-4.262 9.5-9.5 9.5z"/></svg>
+          </div>
+          <div class="cwa-text">
+            <span class="cwa-label">WhatsApp Directo</span>
+            <a href="https://wa.me/528135573723" class="cwa-number" target="_blank" rel="noopener">813 557 3723</a>
+          </div>
+        </div>
+        <div class="contact-details">
+          <div class="cd-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a3a8f" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.9 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>813 557 3723</span></div>
+          <div class="cd-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Zona Metropolitana de Monterrey, N.L.</span></div>
+          <div class="cd-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>Lun–Sáb: 8am–8pm | Dom: 9am–3pm</span></div>
+        </div>
+        <a href="https://wa.me/528135573723?text=Hola,%20necesito%20servicio%20de%20reparación"
+           class="btn-primary-hero contact-wa-btn" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.089.534 4.052 1.472 5.761L.057 23.882l6.304-1.654C8.01 23.041 9.965 23.5 12 23.5c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+          Enviar Mensaje por WhatsApp
+        </a>
+      </div>
+      <div class="contact-form-wrap reveal-up">
+        <form class="contact-form" id="contactForm">
+          <h3 class="form-title">Solicita tu Servicio</h3>
+          <div class="form-row-2">
+            <div class="form-group"><label for="f-nombre">Nombre completo *</label><input type="text" id="f-nombre" name="nombre" placeholder="Tu nombre" required /></div>
+            <div class="form-group"><label for="f-tel">Teléfono / WhatsApp *</label><input type="tel" id="f-tel" name="telefono" placeholder="81 XXXX XXXX" required /></div>
+          </div>
+          <div class="form-group">
+            <label for="f-equipo">Tipo de equipo *</label>
+            <select id="f-equipo" name="equipo" required>
+              <option value="">Selecciona el equipo</option>
+              <option value="lavadora">Lavadora</option>
+              <option value="secadora">Secadora</option>
+              <option value="centro">Centro de lavado</option>
+              <option value="mantenimiento">Mantenimiento preventivo</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="f-colonia">Colonia / Municipio *</label><input type="text" id="f-colonia" name="colonia" placeholder="Tu colonia en Monterrey" required /></div>
+          <div class="form-group"><label for="f-msg">Describe el problema</label><textarea id="f-msg" name="mensaje" rows="3" placeholder="¿Qué falla tiene tu equipo?"></textarea></div>
+          <button type="submit" class="btn-primary-hero form-btn">Solicitar Servicio — Es Gratis</button>
+          <p class="form-privacy">Tu información es confidencial y solo se usa para contactarte.</p>
+        </form>
+      </div>
+    </div>
+    <div class="map-wrap reveal-up">
+      <div class="map-header">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>Servicio en toda la Zona Metropolitana de Monterrey, Nuevo León</span>
+      </div>
+      <iframe title="Zona Metropolitana de Monterrey"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57660.75148178957!2d-100.31628835!3d25.6866142!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8662954f4c67c1b7%3A0x9b8c96f7d5b1e3a1!2sMonterrey%2C%20Nuevo%20Le%C3%B3n!5e0!3m2!1ses!2smx!4v1700000000000"
+        width="100%" height="340" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--  FOOTER                                                     -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-top-line"></div>
+  <div class="sec-container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="imagenes/logo.png" alt="Reparaciones MG" class="footer-logo-img" />
+        </div>
+        <p class="footer-desc">Especialistas en reparación de lavadoras y secadoras en Monterrey y Zona Metropolitana. Servicio profesional, rápido y con garantía.</p>
+        <div class="footer-brands-pill"><span>✦ Whirlpool</span><span class="fp-sep">·</span><span>■ Maytag</span></div>
+      </div>
+      <div class="footer-col">
+        <h5>Servicios</h5>
+        <ul>
+          <li><a href="#servicios">Reparación de Lavadoras</a></li>
+          <li><a href="#servicios">Reparación de Secadoras</a></li>
+          <li><a href="#servicios">Centros de Lavado</a></li>
+          <li><a href="#servicios">Mantenimiento Preventivo</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Navegación</h5>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contacto</h5>
+        <div class="footer-contact-items">
+          <div class="fci"><svg width="14" height="14" viewBox="0 0 24 24" fill="#16a34a"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.089.534 4.052 1.472 5.761L.057 23.882l6.304-1.654C8.01 23.041 9.965 23.5 12 23.5c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg><a href="https://wa.me/528135573723" target="_blank" rel="noopener">813 557 3723</a></div>
+          <div class="fci"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#4a9fff" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Zona Metropolitana MTY, N.L.</span></div>
+          <div class="fci"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>Lun–Sáb: 8am–8pm</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Reparaciones MG — Todos los derechos reservados.</p>
+      <p class="footer-tagline">⚡ Experiencia que hace la diferencia</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a href="https://wa.me/528135573723?text=Hola,%20necesito%20reparaci%C3%B3n%20de%20mi%20lavadora%20o%20secadora"
+   class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+  <div class="wa-pulse-ring"></div>
+  <div class="wa-pulse-ring wa-pulse-ring-2"></div>
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.089.534 4.052 1.472 5.761L.057 23.882l6.304-1.654C8.01 23.041 9.965 23.5 12 23.5c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.5c-1.94 0-3.757-.52-5.317-1.427l-.381-.226-3.96 1.039 1.057-3.855-.247-.397A9.448 9.448 0 0 1 2.5 12c0-5.238 4.262-9.5 9.5-9.5s9.5 4.262 9.5 9.5-4.262 9.5-9.5 9.5z"/></svg>
+  <span class="wa-tooltip">¡Escríbenos!</span>
+</a>
+
+<script src="main.js"></script>
+</body>
+</html>
